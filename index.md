@@ -22,3 +22,27 @@ My name is Michelle Mobius and I'm a junior MechE at Cornell with experience in 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
